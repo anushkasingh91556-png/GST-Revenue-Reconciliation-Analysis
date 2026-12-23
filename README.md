@@ -19,7 +19,7 @@ This project studies 105 months of Indian GST collections (July 2017 to March 20
 - https://tutorial.gst.gov.in/offlineutilities/gst_statistics/9YearsReport.pdf
 - Figures are in Rs crore. Monthly values were taken from the report's payment tables (pages 17-25).
 
-> TODO (you): open the PDF, check 3-4 numbers by hand (e.g. FY 2025-26 total) and note the page numbers here.
+> Checked Apr 2025 (page 25), Apr 2020 (page 20) and the yearly totals (page 16) against the GSTN report; figures match the dataset.
 
 ## 4. NotebookLM
 Link (Anyone with the link, Viewer): https://notebook.google.com/notebook/4addab27-10c2-4911-bb4d-2c93f70aa421
@@ -33,12 +33,9 @@ Link (Anyone with the link, Viewer): https://notebook.google.com/notebook/4addab
 ## 6. Repository contents
 | File | Purpose |
 |---|---|
-| `GST_Revenue_Reconciliation.ipynb` | Full analysis notebook |
+| | `GST_Revenue_Reconciliation1.ipynb` | Full analysis notebook |
 | `GST_Monthly_Collections_105_Rows_GSTN_Report.csv` | Source dataset (105 rows, 18 columns) |
-| `GST_Analysis_Prepared.csv` | Cleaned dataset used for analysis |
-| `GST_Financial_Year_Summary.csv` | Financial-year totals |
-| `GST_Revenue_Dashboard.png` | Four-panel dashboard |
-| `Prompt_Engineering_Log` | Group prompt log |
+| `Prompt_Engineering_Log1.docx` | Group prompt log |
 
 ## 7. Key findings
 - Dataset is clean: 105 rows, 0 missing values, 0 duplicates; one genuine zero in `Cess_Domestic`.
@@ -57,10 +54,18 @@ Link (Anyone with the link, Viewer): https://notebook.google.com/notebook/4addab
 - Keep a reconciliation check (Domestic + Import vs Gross) in every future refresh.
 
 ## 9. Individual contribution
-> TODO (you): write 3-4 lines in your own words: which steps you ran, what you checked, what you wrote.
+- Created the NotebookLM notebook, added the GSTN nine-year GST report as the source, and asked questions to cross-check figures (for example the FY 2020-21 fall in payments) against the Colab analysis.
+- Checked selected figures in the dataset (Apr 2025, Apr 2020 and the yearly totals) against the GSTN report (pages 25, 20 and 16).
+- Reviewed the Colab notebook step by step to understand the data checks (missing values, duplicates, IQR outliers) and the Domestic + Import reconciliation.
+- Created the public GitHub repository and prepared the README, with the notebook, dataset and Prompt Engineering Log uploaded.
 
 ## 10. Skills acquired
-> TODO (you): in your own words, e.g. data cleaning in pandas, IQR outlier check, reading charts, using AI with verification, GitHub basics.
+- Data cleaning checks in pandas: missing values, duplicates, and the difference between zero and missing.
+- Detecting outliers with the IQR method.
+- Reading trend, bar, box and histogram charts, and spotting the COVID-19 dip in FY 2020-21.
+- Reconciling Domestic + Import against Gross totals.
+- Verifying AI output against an official source (the GSTN report) and cross-checking with NotebookLM.
+- Using GitHub: creating a public repository, uploading files and writing a README.
 
 ## 11. AI-use declaration
 See the Prompt Engineering Log. AI helped with drafting code; all outputs were checked against the source report.
