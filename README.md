@@ -35,7 +35,7 @@ Link (Anyone with the link, Viewer): https://notebook.google.com/notebook/4addab
 |---|---|
 | `GST_Revenue_Reconciliation1.ipynb` | Full analysis notebook |
 | `GST_Monthly_Collections_105_Rows_GSTN_Report.csv` | Source dataset (105 rows, 18 columns) |
-| `Prompt_Engineering_Log1.docx` | Group prompt log |
+| `Prompt_Engineering_Log_Final.docx` | Group prompt log |
 
 ## 7. Key findings
 - Dataset is clean: 105 rows, 0 missing values, 0 duplicates; one genuine zero in `Cess_Domestic`.
