@@ -33,7 +33,7 @@ Link (Anyone with the link, Viewer): https://notebook.google.com/notebook/4addab
 ## 6. Repository contents
 | File | Purpose |
 |---|---|
-| | `GST_Revenue_Reconciliation1.ipynb` | Full analysis notebook |
+| `GST_Revenue_Reconciliation1.ipynb` | Full analysis notebook |
 | `GST_Monthly_Collections_105_Rows_GSTN_Report.csv` | Source dataset (105 rows, 18 columns) |
 | `Prompt_Engineering_Log1.docx` | Group prompt log |
 
